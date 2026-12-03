@@ -1,0 +1,35 @@
+body {
+    background-color: #111;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.button {
+    text-align: center;
+    margin-top: 100px;
+}
+.vitnam {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h1 {
+    color: #00aaff;
+    font-size: 40px;
+}
+
+button {
+    background-color: #008cff;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    
+}
+
+button:hover {
+    background-color: #0066cc;
+}
